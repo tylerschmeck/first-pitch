@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T23:47:55+00:00",
+ "generated_at": "2026-11-29T07:44:40+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "NFCA",
@@ -559,12 +559,8 @@
    }
   },
   {
-   "title": "Assistant Coach Softball",
+   "title": "Assistant Coach",
    "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22716836/assistant-coach-softball"
-    },
     {
      "source": "NFCA",
      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/16288201D4A1D6526C3A89AE4682CD7B/jobs/247029"
@@ -587,8 +583,8 @@
    "group": "d3",
    "posted_is_estimate": false,
    "first_seen": "2026-07-30",
-   "salary": "$34,000.00 - $35,000.00",
-   "snippet": "$34,000.00 - $35,000.00 Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player\u2026",
+   "salary": "",
+   "snippet": "Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player development, program\u2026",
    "school": {
     "name": "Bridgewater College",
     "city": "Bridgewater",
@@ -2565,7 +2561,6 @@
   "9f2acc8f097c": "2026-08-28",
   "c4f625e58314": "2026-11-13",
   "0f809bd10ac6": "2026-11-12",
-  "7011b9a026b9": "2026-07-30",
   "744b1f8f5dfd": "2026-11-04",
   "32f02bfbeab7": "2026-11-05",
   "bf89bc0e6dbb": "2026-10-27",
@@ -2575,6 +2570,7 @@
   "a6a41aab1967": "2026-09-25",
   "4f52adc33f74": "2026-09-16",
   "e7240072cf1f": "2026-08-07",
+  "7011b9a026b9": "2026-07-30",
   "6d55eb1c26d8": "2026-09-25",
   "3ccf1431f6fd": "2026-09-25",
   "f1a8857784e3": "2026-09-16",
