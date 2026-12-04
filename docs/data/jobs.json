@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:44:23+00:00",
+ "generated_at": "2026-12-04T04:36:41+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 36,
+ "count": 34,
  "jobs": [
   {
    "title": "Assistant Softball Coach",
@@ -2408,165 +2408,15 @@
      17
     ]
    }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.uamont.edu/jobs"
-    }
-   ],
-   "posted": "2026-08-05",
-   "deadline": "N/A",
-   "contact": "Kyle Lem",
-   "id": "bf19c569e749",
-   "type": "assistant",
-   "school_key": "106485",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "106485",
-   "school_name": "University of Arkansas at Monticello",
-   "city": "Monticello",
-   "state": "AR",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-05",
-   "salary": "",
-   "snippet": "Summary Of Job Duties Duties include assisting in the implementation and management of all phases of a competitive NCAA Division II women\u2019s softball program in accordance with NCAA, Great American Conference, and University regulations including coaching, recruiting, scheduling, traveling, managing budget, supervising athletes, fund-raising, promoting and monitoring academic progress of student athletes, and\u2026",
-   "school": {
-    "name": "University of Arkansas at Monticello",
-    "city": "Monticello",
-    "state": "AR",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Public, 4-year or above",
-    "enrollment": 1610,
-    "sb_players": 26,
-    "sb_opexp": 84163,
-    "sb_expenses": 303501,
-    "sb_revenue": 303501,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 47882,
-    "ac_salary_women": 33990,
-    "student_aid_women": 460369,
-    "recruit_exp_women": 23581,
-    "conference": "Great American Conference",
-    "ath_url": "https://www.uamsports.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     246841,
-     269410,
-     300592,
-     310692,
-     316008,
-     303501
-    ],
-    "trend_players": [
-     18,
-     17,
-     22,
-     23,
-     25,
-     26
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.defiance.edu/employment-opportunities/"
-    }
-   ],
-   "posted": "2026-08-05",
-   "deadline": "N/A",
-   "contact": "Human Resources",
-   "id": "bef6a2f80c46",
-   "type": "assistant",
-   "school_key": "202514",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "202514",
-   "school_name": "Defiance College",
-   "city": "Defiance",
-   "state": "OH",
-   "division": "NAIA",
-   "group": "naia",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-04",
-   "salary": "",
-   "snippet": "Defiance College, an NAIA institution and member of the Wolverine-Hoosier Athletic Conference (WHAC), seeks applications for an Assistant Softball Coach. Under the direction of the Head Coach, responsibilities will include coaching, recruiting, practice planning and preparation, academic monitoring, fund raising, mentoring of student-athletes, developing annual service/engagement projects for student-athletes, and\u2026",
-   "school": {
-    "name": "Defiance College",
-    "city": "Defiance",
-    "state": "OH",
-    "division": "NAIA",
-    "group": "naia",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 481,
-    "sb_players": 17,
-    "sb_opexp": 52581,
-    "sb_expenses": 434280,
-    "sb_revenue": 592355,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 53806,
-    "ac_salary_women": 19292,
-    "student_aid_women": 272302,
-    "recruit_exp_women": 26494,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     91102,
-     111508,
-     142875,
-     91012,
-     102966,
-     434280
-    ],
-    "trend_players": [
-     26,
-     31,
-     28,
-     27,
-     19,
-     17
-    ]
-   }
   }
  ],
  "seen": {
-  "2b88b4539e19": "2026-11-16",
   "9f2acc8f097c": "2026-08-28",
+  "2b88b4539e19": "2026-11-16",
   "c4f625e58314": "2026-11-13",
   "0f809bd10ac6": "2026-11-12",
-  "32f02bfbeab7": "2026-11-05",
   "744b1f8f5dfd": "2026-11-04",
+  "32f02bfbeab7": "2026-11-05",
   "7011b9a026b9": "2026-07-30",
   "bf89bc0e6dbb": "2026-10-27",
   "70271b576bff": "2026-10-21",
