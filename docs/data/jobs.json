@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T22:38:19+00:00",
+ "generated_at": "2026-12-05T08:07:06+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 7
+   "count": 4
   },
   {
    "name": "NFCA",
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 34,
+ "count": 31,
  "jobs": [
   {
    "title": "Assistant Softball Coach",
@@ -331,159 +331,6 @@
    }
   },
   {
-   "title": "Assistant Coach, Softball",
-   "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22716996/assistant-coach-softball"
-    }
-   ],
-   "posted": "2026-11-04",
-   "deadline": "",
-   "contact": "",
-   "id": "32f02bfbeab7",
-   "type": "assistant",
-   "school_key": "164173",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "164173",
-   "school_name": "Stevenson University",
-   "city": "Stevenson",
-   "state": "MD",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-11-05",
-   "salary": "$30,000 to $32,000",
-   "snippet": "Assistant Coach, Softball Summary : The Assistant Coach, Softball is responsible for assisting in all aspects of coaching a highly competitive NCAA Softball team. This includes recruiting student athletes, monitoring student-athlete academic performance, coordinating practices, pre and post-game meetings, team strength and conditioning activities, team travel and meal arrangements, and promoting events and\u2026",
-   "school": {
-    "name": "Stevenson University",
-    "city": "Owings Mills",
-    "state": "MD",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 2805,
-    "sb_players": 29,
-    "sb_opexp": 52818,
-    "sb_expenses": 142779,
-    "sb_revenue": 146827,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 63968,
-    "ac_salary_women": 26526,
-    "student_aid_women": 0,
-    "recruit_exp_women": 56009,
-    "conference": "Middle Atlantic Conferences",
-    "ath_url": "https://www.gomustangsports.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     98148,
-     90392,
-     159405,
-     161107,
-     131082,
-     142779
-    ],
-    "trend_players": [
-     23,
-     28,
-     28,
-     24,
-     18,
-     29
-    ]
-   }
-  },
-  {
-   "title": "Graduate Assistant at FPU Only- Assistant Coach Softball",
-   "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22716738/graduate-assistant-at-fpu-only-assistant-coach-softball"
-    }
-   ],
-   "posted": "2026-11-04",
-   "deadline": "",
-   "contact": "",
-   "id": "744b1f8f5dfd",
-   "type": "other",
-   "school_key": "182795",
-   "tok": [
-    "assistant",
-    "at",
-    "graduate",
-    "only"
-   ],
-   "unitid": "182795",
-   "school_name": "Franklin Pierce University",
-   "city": "Rindge",
-   "state": "NH",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-11-04",
-   "salary": "",
-   "snippet": "Requires an undergraduate degree from an accredited institution and acceptance into a graduate studies program at Franklin Pierce University (acceptance must be confirmed before the candidate is considered). Franklin Pierce University, a proud member of NCAA Division II and the Northeast-10 Conference, is seeking a highly motivated and energetic individual for the position of Graduate Assistant Coach for Softball.\u2026",
-   "school": {
-    "name": "Franklin Pierce University",
-    "city": "Rindge",
-    "state": "NH",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 843,
-    "sb_players": 19,
-    "sb_opexp": 34933,
-    "sb_expenses": 334124,
-    "sb_revenue": 334124,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 55772,
-    "ac_salary_women": 36285,
-    "student_aid_women": 108000,
-    "recruit_exp_women": 19026,
-    "conference": "Northeast 10 Conference",
-    "ath_url": "https://www.fpuravens.com/landing/index",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     262995,
-     306099,
-     339158,
-     293230,
-     295643,
-     334124
-    ],
-    "trend_players": [
-     22,
-     24,
-     22,
-     21,
-     22,
-     19
-    ]
-   }
-  },
-  {
    "title": "Assistant Coach",
    "links": [
     {
@@ -559,12 +406,8 @@
    }
   },
   {
-   "title": "Assistant Coach Softball",
+   "title": "Assistant Coach",
    "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22716836/assistant-coach-softball"
-    },
     {
      "source": "NFCA",
      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/16288201D4A1D6526C3A89AE4682CD7B/jobs/247029"
@@ -587,8 +430,8 @@
    "group": "d3",
    "posted_is_estimate": false,
    "first_seen": "2026-07-30",
-   "salary": "$34,000.00 - $35,000.00",
-   "snippet": "$34,000.00 - $35,000.00 Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player\u2026",
+   "salary": "",
+   "snippet": "Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player development, program\u2026",
    "school": {
     "name": "Bridgewater College",
     "city": "Bridgewater",
@@ -2333,81 +2176,6 @@
      24
     ]
    }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://nfca.org/nfca-job-postings"
-    }
-   ],
-   "posted": "2026-08-06",
-   "deadline": "Until position is filled",
-   "contact": "Vanessa Kellems",
-   "id": "dee816ff8d62",
-   "type": "assistant",
-   "school_key": "174358",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "174358",
-   "school_name": "Minnesota State University Moorhead",
-   "city": "Moorhead",
-   "state": "MN",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-07",
-   "salary": "",
-   "snippet": "Posting Date: 8/6/26 Looking for part time assistant coach- preferable pitching or outfield coach. The Assistant Softball Coach reports to and will assist the Head Softball Coach in directing all activities of the softball program within NCAA, NSIC and MSUM policies, guidelines, and procedures. The Assistant Softball Coach is responsible for supporting the athletic and academic development of student-athletes while\u2026",
-   "school": {
-    "name": "Minnesota State University Moorhead",
-    "city": "Moorhead",
-    "state": "MN",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Public, 4-year or above",
-    "enrollment": 2598,
-    "sb_players": 17,
-    "sb_opexp": 114223,
-    "sb_expenses": 316274,
-    "sb_revenue": 334198,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 5,
-    "hc_salary_women": 82186,
-    "ac_salary_women": 50947,
-    "student_aid_women": 672226,
-    "recruit_exp_women": 29163,
-    "conference": "Northern Sun Intercollegiate Conference",
-    "ath_url": "https://msumdragons.com/",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     212514,
-     228111,
-     257558,
-     415413,
-     360389,
-     316274
-    ],
-    "trend_players": [
-     16,
-     17,
-     15,
-     21,
-     21,
-     17
-    ]
-   }
   }
  ],
  "seen": {
@@ -2415,9 +2183,6 @@
   "9f2acc8f097c": "2026-08-28",
   "c4f625e58314": "2026-11-13",
   "0f809bd10ac6": "2026-11-12",
-  "7011b9a026b9": "2026-07-30",
-  "32f02bfbeab7": "2026-11-05",
-  "744b1f8f5dfd": "2026-11-04",
   "bf89bc0e6dbb": "2026-10-27",
   "70271b576bff": "2026-10-21",
   "74d3ac5ec942": "2026-10-14",
@@ -2425,6 +2190,7 @@
   "a6a41aab1967": "2026-09-25",
   "4f52adc33f74": "2026-09-16",
   "e7240072cf1f": "2026-08-07",
+  "7011b9a026b9": "2026-07-30",
   "6d55eb1c26d8": "2026-09-25",
   "3ccf1431f6fd": "2026-09-25",
   "f1a8857784e3": "2026-09-16",
@@ -2447,6 +2213,8 @@
   "d2e828bf3c1b": "2026-07-09",
   "9d0c126f28b1": "2026-10-02",
   "a0deff2a2c9c": "2026-09-23",
+  "32f02bfbeab7": "2026-11-05",
+  "744b1f8f5dfd": "2026-11-04",
   "59de0ec86b23": "2026-10-29",
   "be9353b4f122": "2026-10-28",
   "072a486f57ef": "2026-07-30",
