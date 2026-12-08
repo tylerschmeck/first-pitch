@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T13:53:53+00:00",
+ "generated_at": "2026-12-08T04:29:51+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 4
+   "count": 6
   },
   {
    "name": "NFCA",
@@ -24,8 +24,81 @@
    "count": 0
   }
  ],
- "count": 31,
+ "count": 32,
  "jobs": [
+  {
+   "title": "Brooklyn College Pitching Coach (Softball)",
+   "links": [
+    {
+     "source": "NCAA Market",
+     "url": "https://ncaamarket.ncaa.org/jobs/22797150/brooklyn-college-pitching-coach-softball"
+    }
+   ],
+   "posted": "2026-12-07",
+   "deadline": "",
+   "contact": "",
+   "id": "009ff85bad5d",
+   "type": "head",
+   "school_key": "190549",
+   "tok": [
+    "brooklyn",
+    "pitching"
+   ],
+   "unitid": "190549",
+   "school_name": "CUNY Brooklyn College",
+   "city": "Brooklyn",
+   "state": "NY",
+   "division": "NCAA D3",
+   "group": "d3",
+   "posted_is_estimate": false,
+   "first_seen": "2026-12-08",
+   "salary": "",
+   "snippet": "Brooklyn College Softball seeks an experienced fastpitch pitching specialist to develop its NCAA Division III pitching staff. The coach will deliver individualized instruction, prepare starters and relievers for competition, and work collaboratively with the Head Coach. KEY RESPONSIBILITIES \u2022 Assess pitchers and create individualized development plans; improve mechanics, command, velocity, pitch movement and\u2026",
+   "school": {
+    "name": "CUNY Brooklyn College",
+    "city": "Brooklyn",
+    "state": "NY",
+    "division": "NCAA D3",
+    "group": "d3",
+    "sector": "Public, 4-year or above",
+    "enrollment": 8096,
+    "sb_players": 16,
+    "sb_opexp": 26240,
+    "sb_expenses": 53184,
+    "sb_revenue": 53184,
+    "sb_head_ft": 0,
+    "sb_head_pt": 1,
+    "sb_asst_ft": 0,
+    "sb_asst_pt": 4,
+    "hc_salary_women": 79843,
+    "ac_salary_women": 80298,
+    "student_aid_women": 0,
+    "recruit_exp_women": 4064,
+    "conference": "",
+    "ath_url": "",
+    "trend_years": [
+     2020,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "trend_exp": [
+     null,
+     44278,
+     38901,
+     48239,
+     53184
+    ],
+    "trend_players": [
+     null,
+     14,
+     17,
+     16,
+     16
+    ]
+   }
+  },
   {
    "title": "Assistant Softball Coach",
    "links": [
@@ -406,8 +479,12 @@
    }
   },
   {
-   "title": "Assistant Coach",
+   "title": "Assistant Coach Softball",
    "links": [
+    {
+     "source": "NCAA Market",
+     "url": "https://ncaamarket.ncaa.org/jobs/22796950/assistant-coach-softball"
+    },
     {
      "source": "NFCA",
      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/16288201D4A1D6526C3A89AE4682CD7B/jobs/247029"
@@ -430,8 +507,8 @@
    "group": "d3",
    "posted_is_estimate": false,
    "first_seen": "2026-07-30",
-   "salary": "",
-   "snippet": "Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player development, program\u2026",
+   "salary": "$34,000.00 - $35,000.00",
+   "snippet": "$34,000.00 - $35,000.00 Bridgewater College is seeking an enthusiastic and student-centered Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player\u2026",
    "school": {
     "name": "Bridgewater College",
     "city": "Bridgewater",
@@ -2179,6 +2256,8 @@
   }
  ],
  "seen": {
+  "7011b9a026b9": "2026-07-30",
+  "009ff85bad5d": "2026-12-08",
   "2b88b4539e19": "2026-11-16",
   "9f2acc8f097c": "2026-08-28",
   "c4f625e58314": "2026-11-13",
@@ -2190,7 +2269,6 @@
   "a6a41aab1967": "2026-09-25",
   "4f52adc33f74": "2026-09-16",
   "e7240072cf1f": "2026-08-07",
-  "7011b9a026b9": "2026-07-30",
   "6d55eb1c26d8": "2026-09-25",
   "3ccf1431f6fd": "2026-09-25",
   "f1a8857784e3": "2026-09-16",
