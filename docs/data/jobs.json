@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:51:41+00:00",
+ "generated_at": "2026-12-09T05:56:50+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 32,
+ "count": 31,
  "jobs": [
   {
    "title": "Brooklyn College Pitching Coach (Softball)",
@@ -2175,81 +2175,6 @@
      24,
      22,
      17,
-     24
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach (Pitching)",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://stthom.applicantpro.com/jobs/4166011"
-    }
-   ],
-   "posted": "2026-08-10",
-   "deadline": "Until position is filled",
-   "contact": "Angela Froboese",
-   "id": "3d904613fa56",
-   "type": "assistant",
-   "school_key": "174914",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "174914",
-   "school_name": "University of St Thomas",
-   "city": "Saint Paul",
-   "state": "MN",
-   "division": "NCAA D1",
-   "group": "d1",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-10",
-   "salary": "",
-   "snippet": "Application Deadline: Until position is filled Posting Date: 8/10/26 Summary Of Job Duties Coach will work with pitchers and help with the rest of the team. Will help plan travel and",
-   "school": {
-    "name": "University of St Thomas",
-    "city": "Saint Paul",
-    "state": "MN",
-    "division": "NCAA D1",
-    "group": "d1",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 6126,
-    "sb_players": 24,
-    "sb_opexp": 107534,
-    "sb_expenses": 1098722,
-    "sb_revenue": 1098722,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 2,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 95687,
-    "ac_salary_women": 56454,
-    "student_aid_women": 5402693,
-    "recruit_exp_women": 129744,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     186919,
-     132702,
-     615447,
-     851361,
-     906957,
-     1098722
-    ],
-    "trend_players": [
-     36,
-     42,
-     28,
-     25,
-     24,
      24
     ]
    }
