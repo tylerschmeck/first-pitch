@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:25:50+00:00",
+ "generated_at": "2026-12-10T14:38:05+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 31,
+ "count": 28,
  "jobs": [
   {
    "title": "Brooklyn College Pitching Coach (Softball)",
@@ -1953,238 +1953,13 @@
      20
     ]
    }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.schooljobs.com/careers/slcc/jobs/5443849/assistant-coach-softball?keywords=softball&pagetype=jobOpportunitiesJobs"
-    }
-   ],
-   "posted": "2026-08-11",
-   "deadline": "Until position is filled",
-   "contact": "Tara Rodrick",
-   "id": "19e669e7e066",
-   "type": "assistant",
-   "school_key": "230746",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "230746",
-   "school_name": "Salt Lake Community College",
-   "city": "Taylorsville",
-   "state": "UT",
-   "division": "NJCAA D1",
-   "group": "juco",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-11",
-   "salary": "",
-   "snippet": "Posting Date: 8/11/26 Searching for an experience college coach ready to develop in either infield, hitting, pitching or a combination of these listed. Competitive program with goals to develop its players for the next",
-   "school": {
-    "name": "Salt Lake Community College",
-    "city": "Taylorsville",
-    "state": "UT",
-    "division": "NJCAA D1",
-    "group": "juco",
-    "sector": "Public, 2-year",
-    "enrollment": 6041,
-    "sb_players": 25,
-    "sb_opexp": 179227,
-    "sb_expenses": 846252,
-    "sb_revenue": 846252,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 78101,
-    "ac_salary_women": 70433,
-    "student_aid_women": 927574,
-    "recruit_exp_women": 6892,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     389030,
-     409896,
-     365078,
-     517413,
-     631225,
-     846252
-    ],
-    "trend_players": [
-     21,
-     23,
-     22,
-     18,
-     23,
-     25
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://nscs.peopleadmin.com/postings/13304"
-    }
-   ],
-   "posted": "2026-08-11",
-   "deadline": "N/A",
-   "contact": "Skye Koehl or Ted Tewahade",
-   "id": "19025299dae1",
-   "type": "assistant",
-   "school_key": "180948",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "180948",
-   "school_name": "Chadron State College",
-   "city": "Chadron",
-   "state": "NE",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-11",
-   "salary": "",
-   "snippet": "Analyzes performance and instructs student athletes in game strategies and techniques to prepare them for softball athletic competition. Recruit student athletes. Observes players while they perform to determine need for individual or team improvement. Coach players individually or in groups, demonstrating",
-   "school": {
-    "name": "Chadron State College",
-    "city": "Chadron",
-    "state": "NE",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Public, 4-year or above",
-    "enrollment": 1369,
-    "sb_players": 21,
-    "sb_opexp": 110903,
-    "sb_expenses": 351058,
-    "sb_revenue": 351058,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 62855,
-    "ac_salary_women": 42594,
-    "student_aid_women": 589619,
-    "recruit_exp_women": 20822,
-    "conference": "Rocky Mountain Athletic Conference",
-    "ath_url": "https://www.chadroneagles.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     259530,
-     284710,
-     339172,
-     314774,
-     463142,
-     351058
-    ],
-    "trend_players": [
-     22,
-     22,
-     27,
-     26,
-     26,
-     21
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach (Pitching)",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://jobs.montevallo.edu/postings/10371"
-    }
-   ],
-   "posted": "2026-08-11",
-   "deadline": "Until position is filled",
-   "contact": "Beth Wade",
-   "id": "57d90c034f57",
-   "type": "assistant",
-   "school_key": "101709",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "101709",
-   "school_name": "University of Montevallo",
-   "city": "Montevallo",
-   "state": "AL",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-11",
-   "salary": "",
-   "snippet": "Posting Date: 8/11/26 The purpose of this position is to provide coaching expertise and leadership and assist the Head Coach in the management and administration of all aspects of a competitive NCAA Division II program resulting in a positive and beneficial intercollegiate experience for student-athletes. Pitching Coach preferred. See job link or email Head Coach Beth Wade for more information",
-   "school": {
-    "name": "University of Montevallo",
-    "city": "Montevallo",
-    "state": "AL",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Public, 4-year or above",
-    "enrollment": 2019,
-    "sb_players": 24,
-    "sb_opexp": 111210,
-    "sb_expenses": 397595,
-    "sb_revenue": 397595,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 57196,
-    "ac_salary_women": 29894,
-    "student_aid_women": 1597956,
-    "recruit_exp_women": 40088,
-    "conference": "Gulf South Conference",
-    "ath_url": "https://www.montevallofalcons.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     397007,
-     435658,
-     339473,
-     360422,
-     371643,
-     397595
-    ],
-    "trend_players": [
-     22,
-     29,
-     24,
-     22,
-     17,
-     24
-    ]
-   }
   }
  ],
  "seen": {
   "009ff85bad5d": "2026-12-08",
   "7011b9a026b9": "2026-07-30",
-  "2b88b4539e19": "2026-11-16",
   "9f2acc8f097c": "2026-08-28",
+  "2b88b4539e19": "2026-11-16",
   "c4f625e58314": "2026-11-13",
   "0f809bd10ac6": "2026-11-12",
   "bf89bc0e6dbb": "2026-10-27",
