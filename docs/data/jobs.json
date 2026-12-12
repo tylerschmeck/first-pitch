@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T02:38:24+00:00",
+ "generated_at": "2026-12-12T18:37:14+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "NFCA",
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 29,
+ "count": 28,
  "jobs": [
   {
    "title": "Head Softball Coach - Massachusetts College of Liberal Arts",
@@ -357,81 +357,6 @@
      20,
      23,
      19
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach - Softball",
-   "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22735820/assistant-coach-softball"
-    }
-   ],
-   "posted": "2026-11-11",
-   "deadline": "",
-   "contact": "",
-   "id": "0f809bd10ac6",
-   "type": "assistant",
-   "school_key": "215947",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "215947",
-   "school_name": "Seton Hill University",
-   "city": "Greensburg",
-   "state": "PA",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-11-12",
-   "salary": "",
-   "snippet": "DEPARTMENT: Athletics SUPERVISED BY: Head Coach, Women\u2019s Softball FLSA STATUS: Exempt EMPLOYMENT STATUS: Full-time POSITION DESCRIPTION: To serve in a full-time capacity as Assistant Coach of the University\u2019s Women\u2019s Softball program. RESPONSIBILITIES/DUTIES: Assist the head coach in planning and conducting practices, games, and team activities. Ensure compliance with NCAA, PSAC, and university policies. recruitment\u2026",
-   "school": {
-    "name": "Seton Hill University",
-    "city": "Greensburg",
-    "state": "PA",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 1394,
-    "sb_players": 28,
-    "sb_opexp": 181262,
-    "sb_expenses": 463521,
-    "sb_revenue": 463521,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 47651,
-    "ac_salary_women": 31451,
-    "student_aid_women": 1431395,
-    "recruit_exp_women": 63312,
-    "conference": "Pennsylvania State Athletic Conference",
-    "ath_url": "https://www.setonhill.edu/athletics",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     286712,
-     311745,
-     384486,
-     374605,
-     473877,
-     463521
-    ],
-    "trend_players": [
-     23,
-     29,
-     34,
-     27,
-     27,
-     28
     ]
    }
   },
@@ -1991,10 +1916,9 @@
   "789f789aa080": "2026-12-12",
   "7011b9a026b9": "2026-07-30",
   "009ff85bad5d": "2026-12-08",
-  "2b88b4539e19": "2026-11-16",
   "9f2acc8f097c": "2026-08-28",
+  "2b88b4539e19": "2026-11-16",
   "c4f625e58314": "2026-11-13",
-  "0f809bd10ac6": "2026-11-12",
   "bf89bc0e6dbb": "2026-10-27",
   "70271b576bff": "2026-10-21",
   "74d3ac5ec942": "2026-10-14",
@@ -2024,6 +1948,7 @@
   "d2e828bf3c1b": "2026-07-09",
   "9d0c126f28b1": "2026-10-02",
   "a0deff2a2c9c": "2026-09-23",
+  "0f809bd10ac6": "2026-11-12",
   "32f02bfbeab7": "2026-11-05",
   "744b1f8f5dfd": "2026-11-04",
   "59de0ec86b23": "2026-10-29",
