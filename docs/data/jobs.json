@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11T07:41:35+00:00",
+ "generated_at": "2026-12-12T02:38:24+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "NFCA",
@@ -24,8 +24,40 @@
    "count": 0
   }
  ],
- "count": 28,
+ "count": 29,
  "jobs": [
+  {
+   "title": "Head Softball Coach - Massachusetts College of Liberal Arts",
+   "links": [
+    {
+     "source": "NCAA Market",
+     "url": "https://ncaamarket.ncaa.org/jobs/22808035/head-softball-coach-massachusetts-college-of-liberal-arts"
+    }
+   ],
+   "posted": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "id": "789f789aa080",
+   "type": "head",
+   "school_key": "mcla",
+   "tok": [
+    "arts",
+    "head",
+    "liberal",
+    "massachusetts"
+   ],
+   "unitid": null,
+   "school_name": "MCLA",
+   "city": "North Adams",
+   "state": "MA",
+   "division": "\u2014",
+   "group": "other",
+   "posted_is_estimate": false,
+   "first_seen": "2026-12-12",
+   "salary": "",
+   "snippet": "Head Coach-Softball: Directly responsible for team and individual compliance to NCAA and operating policies within the department and College Design and implement a training program that advances individual and team performance skills, supporting the achievement of the program's purpose Design a competitive schedule that maximizes athlete development and performance Actively recruit athletes capable of performing at\u2026",
+   "school": null
+  },
   {
    "title": "Brooklyn College Pitching Coach (Softball)",
    "links": [
@@ -1956,10 +1988,11 @@
   }
  ],
  "seen": {
-  "009ff85bad5d": "2026-12-08",
+  "789f789aa080": "2026-12-12",
   "7011b9a026b9": "2026-07-30",
-  "9f2acc8f097c": "2026-08-28",
+  "009ff85bad5d": "2026-12-08",
   "2b88b4539e19": "2026-11-16",
+  "9f2acc8f097c": "2026-08-28",
   "c4f625e58314": "2026-11-13",
   "0f809bd10ac6": "2026-11-12",
   "bf89bc0e6dbb": "2026-10-27",
