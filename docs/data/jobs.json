@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T18:37:14+00:00",
+ "generated_at": "2026-12-13T09:10:58+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "NFCA",
@@ -282,12 +282,8 @@
    }
   },
   {
-   "title": "Head Softball Coach",
+   "title": "Head Coach",
    "links": [
-    {
-     "source": "NCAA Market",
-     "url": "https://ncaamarket.ncaa.org/jobs/22738282/head-softball-coach"
-    },
     {
      "source": "NFCA",
      "url": "https://recruiting.myapps.paychex.com/appone/MainInfoReq.asp?R_ID=7224849&B_ID=91&fid=1&Adid=0&ssbgcolor=17143A&SearchScreenID=26243&CountryID=3&LanguageID=2"
@@ -311,7 +307,7 @@
    "posted_is_estimate": false,
    "first_seen": "2026-11-13",
    "salary": "",
-   "snippet": "The Head Softball Coach is responsible for all aspects of administering and operating an NCAA Division III program. The incumbent will supervise full-time and volunteer assistant coaches, recruit qualified prospective student-athletes, run fundraising events, and handle the administrative functions of the program. This position requires regular afternoon, evening, and weekend availability, including travel with the\u2026",
+   "snippet": "The Head Coach is responsible for the administration and organization of a successful athletic program that competes in the Presidents Athletic Conference at the NCAA Division III",
    "school": {
     "name": "Saint Vincent College",
     "city": "Latrobe",
