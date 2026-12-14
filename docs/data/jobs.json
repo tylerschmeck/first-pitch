@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T01:10:06+00:00",
+ "generated_at": "2026-12-14T19:44:37+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "NFCA",
@@ -24,8 +24,37 @@
    "count": 0
   }
  ],
- "count": 28,
+ "count": 29,
  "jobs": [
+  {
+   "title": "Softball Coach - Andrew College",
+   "links": [
+    {
+     "source": "NCAA Market",
+     "url": "https://ncaamarket.ncaa.org/jobs/22814089/softball-coach-andrew-college"
+    }
+   ],
+   "posted": "2026-12-14",
+   "deadline": "",
+   "contact": "",
+   "id": "2a8949a76696",
+   "type": "head",
+   "school_key": "bechler leadership",
+   "tok": [
+    "andrew"
+   ],
+   "unitid": null,
+   "school_name": "Bechler Leadership",
+   "city": "Cuthbert",
+   "state": "GA",
+   "division": "\u2014",
+   "group": "other",
+   "posted_is_estimate": false,
+   "first_seen": "2026-12-14",
+   "salary": "",
+   "snippet": "Andrew College has teamed up with Bechler Leadership to actively recruit a full-time head coach for its NAIA Softball program. DUTIES AND RESPONSIBILITIES: Key responsibilities for this role include recruiting, budgeting, fundraising, alumni relations, community engagement, scheduling, promoting, training and conditioning, skill instruction, student-athlete and staff development, academic support, compliance, and\u2026",
+   "school": null
+  },
   {
    "title": "Head Softball Coach - Massachusetts College of Liberal Arts",
    "links": [
@@ -1909,9 +1938,10 @@
   }
  ],
  "seen": {
+  "2a8949a76696": "2026-12-14",
   "789f789aa080": "2026-12-12",
-  "7011b9a026b9": "2026-07-30",
   "009ff85bad5d": "2026-12-08",
+  "7011b9a026b9": "2026-07-30",
   "9f2acc8f097c": "2026-08-28",
   "2b88b4539e19": "2026-11-16",
   "c4f625e58314": "2026-11-13",
