@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T19:44:37+00:00",
+ "generated_at": "2026-12-15T15:30:22+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
   {
    "name": "NCAA Market",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "NFCA",
@@ -24,8 +24,84 @@
    "count": 0
   }
  ],
- "count": 29,
+ "count": 30,
  "jobs": [
+  {
+   "title": "Intern / Assistant Softball Coach",
+   "links": [
+    {
+     "source": "NCAA Market",
+     "url": "https://ncaamarket.ncaa.org/jobs/22815760/intern-assistant-softball-coach"
+    }
+   ],
+   "posted": "2026-12-14",
+   "deadline": "",
+   "contact": "",
+   "id": "2e6732f1da1f",
+   "type": "other",
+   "school_key": "150756",
+   "tok": [
+    "assistant",
+    "intern"
+   ],
+   "unitid": "150756",
+   "school_name": "Hanover College",
+   "city": "Hanover",
+   "state": "IN",
+   "division": "NCAA D3",
+   "group": "d3",
+   "posted_is_estimate": false,
+   "first_seen": "2026-12-15",
+   "salary": "",
+   "snippet": "Primary Function: The Assistant Softball Coach is involved in the day-to-day activities of Hanover College\u2019s D-III athletic program. Responsible for assisting the head coach with all aspects of the program including but not limited to coaching, recruiting, teaching duties, transporting teams to games and tournaments, and additional tasks assigned. Administrative Responsibilities: Assist the Head Coach in\u2026",
+   "school": {
+    "name": "Hanover College",
+    "city": "Hanover",
+    "state": "IN",
+    "division": "NCAA D3",
+    "group": "d3",
+    "sector": "Private nonprofit, 4-year or above",
+    "enrollment": 1021,
+    "sb_players": 19,
+    "sb_opexp": 57785,
+    "sb_expenses": 117221,
+    "sb_revenue": 117221,
+    "sb_head_ft": 0,
+    "sb_head_pt": 1,
+    "sb_asst_ft": 0,
+    "sb_asst_pt": 1,
+    "hc_salary_women": 60502,
+    "ac_salary_women": 42304,
+    "student_aid_women": 0,
+    "recruit_exp_women": 35985,
+    "conference": "Heartland Collegiate Athletic Conference",
+    "ath_url": "https://athletics.hanover.edu/landing/index",
+    "trend_years": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "trend_exp": [
+     78938,
+     78108,
+     101667,
+     108826,
+     97785,
+     117221
+    ],
+    "trend_players": [
+     17,
+     14,
+     14,
+     19,
+     17,
+     19
+    ]
+   }
+  },
   {
    "title": "Softball Coach - Andrew College",
    "links": [
@@ -1938,12 +2014,13 @@
   }
  ],
  "seen": {
+  "2e6732f1da1f": "2026-12-15",
   "2a8949a76696": "2026-12-14",
   "789f789aa080": "2026-12-12",
-  "009ff85bad5d": "2026-12-08",
   "7011b9a026b9": "2026-07-30",
-  "9f2acc8f097c": "2026-08-28",
+  "009ff85bad5d": "2026-12-08",
   "2b88b4539e19": "2026-11-16",
+  "9f2acc8f097c": "2026-08-28",
   "c4f625e58314": "2026-11-13",
   "bf89bc0e6dbb": "2026-10-27",
   "70271b576bff": "2026-10-21",
