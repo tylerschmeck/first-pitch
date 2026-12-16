@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:30:22+00:00",
+ "generated_at": "2026-12-16T08:43:45+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
@@ -24,7 +24,7 @@
    "count": 0
   }
  ],
- "count": 30,
+ "count": 28,
  "jobs": [
   {
    "title": "Intern / Assistant Softball Coach",
@@ -1859,156 +1859,6 @@
      21,
      19,
      19
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach (Hitting)",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.bates.edu/employment/opportunities/?job=493140"
-    }
-   ],
-   "posted": "2026-08-17",
-   "deadline": "Until position is filled",
-   "contact": "Kat McKay",
-   "id": "62f9abccf6ec",
-   "type": "assistant",
-   "school_key": "160977",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "160977",
-   "school_name": "Bates College",
-   "city": "Lewiston",
-   "state": "ME",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-17",
-   "salary": "",
-   "snippet": "Posting Date: 8/17/26 Bates Softball is looking for a full-time assistant coach. This position comes with great benefits and the option for housing in an assistant coach house, if needed. Would prefer someone with a hitting background who is also comfortable working alongside our staff with defensive strategies. Experience with Teamworks, coordinating team travel, player development, and building practice plans is\u2026",
-   "school": {
-    "name": "Bates College",
-    "city": "Lewiston",
-    "state": "ME",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 1760,
-    "sb_players": 17,
-    "sb_opexp": 38073,
-    "sb_expenses": 274218,
-    "sb_revenue": 285041,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 60908,
-    "ac_salary_women": 42616,
-    "student_aid_women": 0,
-    "recruit_exp_women": 41109,
-    "conference": "New England Small College Athletic Conference",
-    "ath_url": "https://www.gobatesbobcats.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     119891,
-     90190,
-     216546,
-     182635,
-     214169,
-     274218
-    ],
-    "trend_players": [
-     18,
-     14,
-     16,
-     17,
-     20,
-     17
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://nfca.org/nfca-job-postings"
-    }
-   ],
-   "posted": "2026-08-17",
-   "deadline": "Until position is filled",
-   "contact": "Ashton Friend",
-   "id": "77fdfc3157f6",
-   "type": "assistant",
-   "school_key": "154925",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "154925",
-   "school_name": "Coffeyville Community College",
-   "city": "Coffeyville",
-   "state": "KS",
-   "division": "NJCAA D1",
-   "group": "juco",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-17",
-   "salary": "",
-   "snippet": "Posting Date: 8/17/26 Coffeyville Softball is looking for a full-time assistant coach. Coffeyville is an NJCAA DII school that competes in the Kansas Jayhawk Community College Conference (KJCCC)/Region 6. The position will be expected to assist the head coach with managing and supervising the day-to-day operations while helping develop student-athletes on and off the field. Pitching experience is preferred but not\u2026",
-   "school": {
-    "name": "Coffeyville Community College",
-    "city": "Coffeyville",
-    "state": "KS",
-    "division": "NJCAA D1",
-    "group": "juco",
-    "sector": "Public, 2-year",
-    "enrollment": 766,
-    "sb_players": 20,
-    "sb_opexp": 55248,
-    "sb_expenses": 208127,
-    "sb_revenue": 194032,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 61870,
-    "ac_salary_women": 29700,
-    "student_aid_women": 421290,
-    "recruit_exp_women": 11800,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     103296,
-     106230,
-     110741,
-     203680,
-     197430,
-     208127
-    ],
-    "trend_players": [
-     22,
-     25,
-     13,
-     13,
-     19,
-     20
     ]
    }
   }
