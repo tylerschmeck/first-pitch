@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:43:45+00:00",
+ "generated_at": "2026-12-16T19:31:48+00:00",
  "eada_year": "2024\u201325",
  "max_age_days": 120,
  "sources": [
@@ -11,7 +11,7 @@
   {
    "name": "NFCA",
    "ok": true,
-   "count": 34
+   "count": 15
   },
   {
    "name": "NJCAA Career Center",
@@ -24,8 +24,83 @@
    "count": 0
   }
  ],
- "count": 28,
+ "count": 18,
  "jobs": [
+  {
+   "title": "Assistant Coach",
+   "links": [
+    {
+     "source": "NFCA",
+     "url": "https://www.iavalley.edu/join-our-team/index.html"
+    }
+   ],
+   "posted": "2026-12-16",
+   "deadline": "Until position is filled",
+   "contact": "Nate Forsyth",
+   "id": "b758c6769467",
+   "type": "assistant",
+   "school_key": "153296",
+   "tok": [
+    "assistant"
+   ],
+   "unitid": "153296",
+   "school_name": "Ellsworth Community College",
+   "city": "Iowa Falls",
+   "state": "IA",
+   "division": "NJCAA D1",
+   "group": "juco",
+   "posted_is_estimate": false,
+   "first_seen": "2026-12-16",
+   "salary": "",
+   "snippet": "Posting Date: 12/16/26 Assists Head Coach in providing an environment for successful recruitment and retention of student athletes. Supports the development of student athletes\u2019 success in the classroom and in their respective sport. Coordinates travel, game schedule and game management. Provides for program needs within allocated budget, including inventory of all equipment and uniforms. Assists with maintenance of\u2026",
+   "school": {
+    "name": "Ellsworth Community College",
+    "city": "Iowa Falls",
+    "state": "IA",
+    "division": "NJCAA D1",
+    "group": "juco",
+    "sector": "Public, 2-year",
+    "enrollment": 468,
+    "sb_players": 22,
+    "sb_opexp": 110647,
+    "sb_expenses": 237872,
+    "sb_revenue": 237872,
+    "sb_head_ft": 0,
+    "sb_head_pt": 1,
+    "sb_asst_ft": 0,
+    "sb_asst_pt": 2,
+    "hc_salary_women": 63391,
+    "ac_salary_women": 16438,
+    "student_aid_women": 213186,
+    "recruit_exp_women": 991,
+    "conference": "",
+    "ath_url": "",
+    "trend_years": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "trend_exp": [
+     86907,
+     118508,
+     122691,
+     132909,
+     254980,
+     237872
+    ],
+    "trend_players": [
+     19,
+     20,
+     19,
+     17,
+     16,
+     22
+    ]
+   }
+  },
   {
    "title": "Intern / Assistant Softball Coach",
    "links": [
@@ -726,81 +801,6 @@
    "links": [
     {
      "source": "NFCA",
-     "url": "https://clarku.interviewexchange.com/jobofferdetails.jsp?JOBID=206190"
-    }
-   ],
-   "posted": "2026-10-28",
-   "deadline": "Open until filled Posting Date: 10/28/26",
-   "contact": "Kirsten Clark",
-   "id": "bf89bc0e6dbb",
-   "type": "head",
-   "school_key": "165334",
-   "tok": [
-    "head"
-   ],
-   "unitid": "165334",
-   "school_name": "Clark University",
-   "city": "Worcester",
-   "state": "MA",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-10-27",
-   "salary": "",
-   "snippet": "Clark University seeks a Head Softball Coach who brings a competitive spirit, a love of the game, and a talent for bringing out the best in student-athletes. Leading the Cougars in NCAA Division III's New England Women's and Men's Athletic Conference (NEWMAC), you'll guide all aspects of the program, from recruiting and player development to game strategy and team culture. You'll join a university where athletics is\u2026",
-   "school": {
-    "name": "Clark University",
-    "city": "Worcester",
-    "state": "MA",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 2199,
-    "sb_players": 20,
-    "sb_opexp": 51937,
-    "sb_expenses": 145607,
-    "sb_revenue": 145607,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 3,
-    "hc_salary_women": 57407,
-    "ac_salary_women": 40892,
-    "student_aid_women": 0,
-    "recruit_exp_women": 26768,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     119690,
-     84817,
-     125607,
-     152373,
-     175814,
-     145607
-    ],
-    "trend_players": [
-     23,
-     20,
-     21,
-     21,
-     22,
-     20
-    ]
-   }
-  },
-  {
-   "title": "Head Coach",
-   "links": [
-    {
-     "source": "NFCA",
      "url": "https://www.teamworkonline.com/baseball-jobs/northwoodsleague/%20madison-night-mares-jobs/softball-head-coach-2194361"
     }
    ],
@@ -1053,82 +1053,6 @@
    }
   },
   {
-   "title": "Head Coach/WPE Instructor",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://apptrkr.com/9849650"
-    }
-   ],
-   "posted": "2026-09-25",
-   "deadline": "N/A Posting Date: 9/25/26",
-   "contact": "Nicholas Civitarese",
-   "id": "a6a41aab1967",
-   "type": "head",
-   "school_key": "168421",
-   "tok": [
-    "head",
-    "instructor"
-   ],
-   "unitid": "168421",
-   "school_name": "Worcester Polytechnic Institute",
-   "city": "Worcester",
-   "state": "MA",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-09-25",
-   "salary": "",
-   "snippet": "Responsible for providing leadership and direction for all aspects of the Softball program as they compete competitively in NCAA Division III athletics while providing an educational environment which enhances the development of the whole student-athlete. Additional responsibilities include teaching courses in physical education as well as departmental administrative",
-   "school": {
-    "name": "Worcester Polytechnic Institute",
-    "city": "Worcester",
-    "state": "MA",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 5330,
-    "sb_players": 19,
-    "sb_opexp": 79230,
-    "sb_expenses": 217517,
-    "sb_revenue": 217517,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 4,
-    "hc_salary_women": 90833,
-    "ac_salary_women": 64938,
-    "student_aid_women": 0,
-    "recruit_exp_women": 23964,
-    "conference": "New England Women's and Men's Athletic Conference",
-    "ath_url": "https://athletics.wpi.edu",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     113170,
-     116203,
-     189264,
-     182803,
-     199287,
-     217517
-    ],
-    "trend_players": [
-     18,
-     20,
-     15,
-     20,
-     19,
-     19
-    ]
-   }
-  },
-  {
    "title": "Assistant Coach",
    "links": [
     {
@@ -1156,81 +1080,6 @@
    "salary": "",
    "snippet": "Posting Date: 9/25/26 Oregon High School, located in a southern suburb of Madison, Wisconsin, is looking for TWO [2] assistant coaches. Both positions will be responsible for coaching positions program-wide but will coach our JV1 team on game day [1 Head Coach and 1 Assistant]. Pitching experience preferred but not required, but a program-wide pitching coordinator is",
    "school": null
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://dickinson.wd108.myworkdayjobs.com/en-US/Jobs/details/Assistant-Softball-Coach_JR100588"
-    }
-   ],
-   "posted": "2026-09-25",
-   "deadline": "Until position is filled",
-   "contact": "Sami Davidson",
-   "id": "3ccf1431f6fd",
-   "type": "assistant",
-   "school_key": "212009",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "212009",
-   "school_name": "Dickinson College",
-   "city": "Carlisle",
-   "state": "PA",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-09-25",
-   "salary": "",
-   "snippet": "Posting Date: 9/25/26 Dickinson College is seeking an Assistant Softball Coach to join its NCAA Division III softball program. This full-time position reports to the Head Softball Coach and offers an opportunity to help develop student-athletes while contributing to a competitive, values-driven program. The successful candidate will assist with coaching, recruiting, player development, program operations, and\u2026",
-   "school": {
-    "name": "Dickinson College",
-    "city": "Carlisle",
-    "state": "PA",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 2270,
-    "sb_players": 16,
-    "sb_opexp": 26074,
-    "sb_expenses": 96391,
-    "sb_revenue": 125723,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 52358,
-    "ac_salary_women": 28288,
-    "student_aid_women": 0,
-    "recruit_exp_women": 29341,
-    "conference": "Centennial Conference",
-    "ath_url": "https://www.dickinsonathletics.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     85968,
-     96637,
-     97264,
-     99779,
-     74528,
-     96391
-    ],
-    "trend_players": [
-     21,
-     21,
-     16,
-     20,
-     17,
-     16
-    ]
-   }
   },
   {
    "title": "Director of Operations",
@@ -1261,625 +1110,30 @@
    "salary": "",
    "snippet": "The purpose of the Director of Operations \u2013 Softball position is to direct the day-to-day operations of the UND softball program. These duties include, but are not limited to, arranging team travel, practice and game day duties including keeping statistics for data analysis, serving as the softball camp director, developing a competitive game schedule under the direction of the Head Coach, & overseeing travel and\u2026",
    "school": null
-  },
-  {
-   "title": "Head Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.ursinus.edu/live/profiles/11538-head-coach-womens-softball"
-    }
-   ],
-   "posted": "2026-09-16",
-   "deadline": "N/A Posting Date: 9/16/26",
-   "contact": "Al Reiser",
-   "id": "4f52adc33f74",
-   "type": "head",
-   "school_key": "216524",
-   "tok": [
-    "head"
-   ],
-   "unitid": "216524",
-   "school_name": "Ursinus College",
-   "city": "Collegeville",
-   "state": "PA",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-09-16",
-   "salary": "",
-   "snippet": "The Head Coach is responsible for the administration and organization of a successful athletic program that competes in the Centennial Conference at the NCAA Division III",
-   "school": {
-    "name": "Ursinus College",
-    "city": "Collegeville",
-    "state": "PA",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 1487,
-    "sb_players": 17,
-    "sb_opexp": 25786,
-    "sb_expenses": 134908,
-    "sb_revenue": 134908,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 4,
-    "hc_salary_women": 66111,
-    "ac_salary_women": 35369,
-    "student_aid_women": 0,
-    "recruit_exp_women": 29086,
-    "conference": "Centennial Conference",
-    "ath_url": "https://www.ursinusathletics.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     119607,
-     87156,
-     140754,
-     149936,
-     139576,
-     134908
-    ],
-    "trend_players": [
-     20,
-     25,
-     24,
-     23,
-     21,
-     17
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5d9b6439-fef5-4e9e-a43b-c8a37684841c&ccId=19000101_000001&lang=en_US&jobId=629542"
-    }
-   ],
-   "posted": "2026-09-16",
-   "deadline": "Until position is filled",
-   "contact": "Gregory Cary",
-   "id": "f1a8857784e3",
-   "type": "assistant",
-   "school_key": "225371",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "225371",
-   "school_name": "Hill College",
-   "city": "Hillsboro",
-   "state": "TX",
-   "division": "NJCAA D1",
-   "group": "juco",
-   "posted_is_estimate": false,
-   "first_seen": "2026-09-16",
-   "salary": "",
-   "snippet": "Posting Date: 9/16/26 Full Description in link application!! Assist in the following areas of Softball Program Recruiting Practice Plan / Execution Field Maintenance / Game Prep Academic Awareness Game Day / Travel Day operations Fundraising Community Engagement Overall program growth Secondary Responsibilities Live on campus Secure residence halls Safety team Nights & Weekends Work athletic events on",
-   "school": {
-    "name": "Hill College",
-    "city": "Hillsboro",
-    "state": "TX",
-    "division": "NJCAA D1",
-    "group": "juco",
-    "sector": "Public, 2-year",
-    "enrollment": 845,
-    "sb_players": 21,
-    "sb_opexp": 26886,
-    "sb_expenses": 212334,
-    "sb_revenue": 231791,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 56812,
-    "ac_salary_women": 15740,
-    "student_aid_women": 375303,
-    "recruit_exp_women": 4955,
-    "conference": "",
-    "ath_url": "",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     142917,
-     126659,
-     172251,
-     192281,
-     161106,
-     212334
-    ],
-    "trend_players": [
-     23,
-     18,
-     21,
-     21,
-     24,
-     21
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach (Pitching)",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://moreheadstate.peopleadmin.com/postings/44993"
-    }
-   ],
-   "posted": "2026-09-03",
-   "deadline": "N/A",
-   "contact": "Mallory Borden",
-   "id": "ac3839776ddd",
-   "type": "assistant",
-   "school_key": "157386",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "157386",
-   "school_name": "Morehead State University",
-   "city": "Morehead",
-   "state": "KY",
-   "division": "NCAA D1",
-   "group": "d1",
-   "posted_is_estimate": false,
-   "first_seen": "2026-09-03",
-   "salary": "",
-   "snippet": "The primary responsibility of the Assistant Softball Coach is instructing student athletes in the performance of the sport of softball. To that end, under the supervision of the Head Women\u2019s Softball Coach, the incumbent will perform coaching duties pertinent to the position. Assist with other duties including, but not limited to, recruiting student-athletes, academic progress of student-athletes, planning\u2026",
-   "school": {
-    "name": "Morehead State University",
-    "city": "Morehead",
-    "state": "KY",
-    "division": "NCAA D1",
-    "group": "d1",
-    "sector": "Public, 4-year or above",
-    "enrollment": 4197,
-    "sb_players": 18,
-    "sb_opexp": 271046,
-    "sb_expenses": 697858,
-    "sb_revenue": 697388,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 58102,
-    "ac_salary_women": 19755,
-    "student_aid_women": 1505062,
-    "recruit_exp_women": 46922,
-    "conference": "Ohio Valley Conference",
-    "ath_url": "https://www.msueagles.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     354391,
-     380691,
-     442680,
-     434420,
-     574313,
-     697858
-    ],
-    "trend_players": [
-     21,
-     21,
-     22,
-     15,
-     21,
-     18
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.bates.edu/employment/opportunities/?job=493140"
-    }
-   ],
-   "posted": "2026-08-25",
-   "deadline": "Until position is filled",
-   "contact": "Diann Ramsey",
-   "id": "3cc86b697de3",
-   "type": "assistant",
-   "school_key": "164465",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "164465",
-   "school_name": "Amherst College",
-   "city": "Amherst",
-   "state": "MA",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-25",
-   "salary": "",
-   "snippet": "Posting Date: 8/25/26 Full Time Assistant",
-   "school": {
-    "name": "Amherst College",
-    "city": "Amherst",
-    "state": "MA",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 1911,
-    "sb_players": 15,
-    "sb_opexp": 74757,
-    "sb_expenses": 289038,
-    "sb_revenue": 289038,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 1,
-    "hc_salary_women": 117785,
-    "ac_salary_women": 39039,
-    "student_aid_women": 0,
-    "recruit_exp_women": 68244,
-    "conference": "New England Small College Athletic Conference",
-    "ath_url": "https://athletics.amherst.edu/landing/index",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     193247,
-     169014,
-     261871,
-     205757,
-     268322,
-     289038
-    ],
-    "trend_players": [
-     18,
-     17,
-     13,
-     15,
-     14,
-     15
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/Assistant-Coach--Softball_JR104732"
-    }
-   ],
-   "posted": "2026-08-21",
-   "deadline": "Until position is filled",
-   "contact": "Jennifer Lapicki",
-   "id": "c576021ccc92",
-   "type": "assistant",
-   "school_key": "163286",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "163286",
-   "school_name": "University of Maryland-College Park",
-   "city": "College Park",
-   "state": "MD",
-   "division": "NCAA D1",
-   "group": "d1",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-21",
-   "salary": "",
-   "snippet": "Posting Date: 8/21/26 Assist the Head Softball Coach with the organization, development, and implementation of a competitive NCAA Division I women\u2019s softball program that competes in the Big Ten Conference. Responsibilities include recruiting, scouting, coaching, travel coordination, program administration, fundraising, and other duties the Head Coach",
-   "school": {
-    "name": "University of Maryland-College Park",
-    "city": "College Park",
-    "state": "MD",
-    "division": "NCAA D1",
-    "group": "d1",
-    "sector": "Public, 4-year or above",
-    "enrollment": 29078,
-    "sb_players": 20,
-    "sb_opexp": 459741,
-    "sb_expenses": 1790898,
-    "sb_revenue": 307111,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 2,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 422409,
-    "ac_salary_women": 94515,
-    "student_aid_women": 8222557,
-    "recruit_exp_women": 596091,
-    "conference": "Big Ten Conference",
-    "ath_url": "https://www.umterps.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     1278104,
-     1398599,
-     1556562,
-     1771425,
-     1842714,
-     1790898
-    ],
-    "trend_players": [
-     19,
-     25,
-     20,
-     20,
-     20,
-     20
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach (Part-Time)",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://nfca.org/nfca-job-postings"
-    }
-   ],
-   "posted": "2026-08-20",
-   "deadline": "Until position is filled",
-   "contact": "Amber Maisonet",
-   "id": "82d0c2a18f9d",
-   "type": "assistant",
-   "school_key": "129215",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "129215",
-   "school_name": "Eastern Connecticut State University",
-   "city": "Willimantic",
-   "state": "CT",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-20",
-   "salary": "",
-   "snippet": "Posting Date: 8/20/26 Eastern Connecticut State University\u2019s Softball team is looking for a part-time Assistant Coach specializing in pitching. This position is located onsite in Willimantic, CT. You will report to the Head Coach of the Softball team. What you'll do Participate in the leading and implementing the preseason and season practices. Help monitor conditioning programs Provide input to the evaluation of\u2026",
-   "school": {
-    "name": "Eastern Connecticut State University",
-    "city": "Willimantic",
-    "state": "CT",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Public, 4-year or above",
-    "enrollment": 3262,
-    "sb_players": 19,
-    "sb_opexp": 74327,
-    "sb_expenses": 258290,
-    "sb_revenue": 258290,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 3,
-    "hc_salary_women": 111514,
-    "ac_salary_women": 48989,
-    "student_aid_women": 0,
-    "recruit_exp_women": 9067,
-    "conference": "Little East Conference",
-    "ath_url": "https://gowarriorathletics.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     239672,
-     250954,
-     314309,
-     374893,
-     280886,
-     258290
-    ],
-    "trend_players": [
-     20,
-     18,
-     21,
-     20,
-     19,
-     19
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://uscjobs.sc.edu/postings/211776"
-    }
-   ],
-   "posted": "2026-08-20",
-   "deadline": "8/22/26",
-   "contact": "Dexter Harris",
-   "id": "37fd008740ce",
-   "type": "assistant",
-   "school_key": "218645",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "218645",
-   "school_name": "University of South Carolina Aiken",
-   "city": "Aiken",
-   "state": "SC",
-   "division": "NCAA D2",
-   "group": "d2",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-20",
-   "salary": "",
-   "snippet": "The University of South Carolina Aiken, an NCAA Division II Institution, is seeking an Assistant Softball Coach. Under the direction of the Head Coach, the Assistant Coach is responsible for assisting with all aspects of a competitive NCAA Division II program. The successful candidate will recruit student-athletes who have the ability to succeed academically and athletically, while promoting, developing, and\u2026",
-   "school": {
-    "name": "University of South Carolina Aiken",
-    "city": "Aiken",
-    "state": "SC",
-    "division": "NCAA D2",
-    "group": "d2",
-    "sector": "Public, 4-year or above",
-    "enrollment": 2571,
-    "sb_players": 20,
-    "sb_opexp": 87080,
-    "sb_expenses": 403350,
-    "sb_revenue": 403349,
-    "sb_head_ft": 1,
-    "sb_head_pt": 0,
-    "sb_asst_ft": 1,
-    "sb_asst_pt": 0,
-    "hc_salary_women": 61757,
-    "ac_salary_women": 42754,
-    "student_aid_women": 905382,
-    "recruit_exp_women": 21104,
-    "conference": "Peach Belt Conference",
-    "ath_url": "https://www.pacersports.com",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     286878,
-     242991,
-     362269,
-     407005,
-     396910,
-     403350
-    ],
-    "trend_players": [
-     22,
-     24,
-     20,
-     26,
-     22,
-     20
-    ]
-   }
-  },
-  {
-   "title": "Assistant Coach",
-   "links": [
-    {
-     "source": "NFCA",
-     "url": "https://www.beloit.edu/live/profiles/11059-assistant-softball-coach"
-    }
-   ],
-   "posted": "2026-08-20",
-   "deadline": "Until position is filled",
-   "contact": "Kim Zarling",
-   "id": "3c2d2a4f2c45",
-   "type": "assistant",
-   "school_key": "238333",
-   "tok": [
-    "assistant"
-   ],
-   "unitid": "238333",
-   "school_name": "Beloit College",
-   "city": "Beloit",
-   "state": "WI",
-   "division": "NCAA D3",
-   "group": "d3",
-   "posted_is_estimate": false,
-   "first_seen": "2026-08-20",
-   "salary": "",
-   "snippet": "Posting Date: 8/20/26 The College is seeking candidates for this position who can demonstrate a record of success in coaching softball and recruiting student-athletes at the collegiate level. In addition, candidates will support the Sports Information Director in the fall semester in covering various",
-   "school": {
-    "name": "Beloit College",
-    "city": "Beloit",
-    "state": "WI",
-    "division": "NCAA D3",
-    "group": "d3",
-    "sector": "Private nonprofit, 4-year or above",
-    "enrollment": 924,
-    "sb_players": 19,
-    "sb_opexp": 63755,
-    "sb_expenses": 147288,
-    "sb_revenue": 147288,
-    "sb_head_ft": 0,
-    "sb_head_pt": 1,
-    "sb_asst_ft": 0,
-    "sb_asst_pt": 4,
-    "hc_salary_women": 41942,
-    "ac_salary_women": 19757,
-    "student_aid_women": 0,
-    "recruit_exp_women": 15395,
-    "conference": "Midwest Conference",
-    "ath_url": "https://www.beloit.edu/bucs/",
-    "trend_years": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "trend_exp": [
-     110930,
-     95795,
-     142234,
-     142060,
-     135475,
-     147288
-    ],
-    "trend_players": [
-     15,
-     18,
-     24,
-     21,
-     19,
-     19
-    ]
-   }
   }
  ],
  "seen": {
   "2e6732f1da1f": "2026-12-15",
   "2a8949a76696": "2026-12-14",
   "789f789aa080": "2026-12-12",
-  "7011b9a026b9": "2026-07-30",
   "009ff85bad5d": "2026-12-08",
-  "2b88b4539e19": "2026-11-16",
+  "7011b9a026b9": "2026-07-30",
   "9f2acc8f097c": "2026-08-28",
+  "2b88b4539e19": "2026-11-16",
   "c4f625e58314": "2026-11-13",
-  "bf89bc0e6dbb": "2026-10-27",
   "70271b576bff": "2026-10-21",
   "74d3ac5ec942": "2026-10-14",
   "32267aae1b0b": "2026-09-28",
-  "a6a41aab1967": "2026-09-25",
-  "4f52adc33f74": "2026-09-16",
+  "b758c6769467": "2026-12-16",
   "e7240072cf1f": "2026-08-07",
   "6d55eb1c26d8": "2026-09-25",
+  "33b662c4df3d": "2026-11-03",
+  "d2e828bf3c1b": "2026-07-09",
+  "9d0c126f28b1": "2026-10-02",
+  "a0deff2a2c9c": "2026-09-23",
+  "bf89bc0e6dbb": "2026-10-27",
+  "a6a41aab1967": "2026-09-25",
+  "4f52adc33f74": "2026-09-16",
   "3ccf1431f6fd": "2026-09-25",
   "f1a8857784e3": "2026-09-16",
   "ac3839776ddd": "2026-09-03",
@@ -1897,10 +1151,6 @@
   "dee816ff8d62": "2026-08-07",
   "bef6a2f80c46": "2026-08-04",
   "bf19c569e749": "2026-08-05",
-  "33b662c4df3d": "2026-11-03",
-  "d2e828bf3c1b": "2026-07-09",
-  "9d0c126f28b1": "2026-10-02",
-  "a0deff2a2c9c": "2026-09-23",
   "0f809bd10ac6": "2026-11-12",
   "32f02bfbeab7": "2026-11-05",
   "744b1f8f5dfd": "2026-11-04",
